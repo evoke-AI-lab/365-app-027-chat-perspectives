@@ -1,0 +1,1101 @@
+body.group {
+  --paper: #f8f5ed;
+  --ink: #262540;
+  --accent: #593c87;
+  --soft: #f0e9fb;
+  --line: #e0dce8;
+  --dim: #ebe7ef;
+  --sub: #595870;
+}
+.group #studio {
+  max-width: 1380px;
+}
+.safe {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  background: #e4efe7;
+  border-radius: 13px;
+  padding: 9px 14px;
+  color: #1d513d;
+  font-size: 14px;
+  margin-bottom: 18px;
+}
+.safe button {
+  flex: none;
+}
+
+.groupHero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.32fr) minmax(0, 1fr);
+  gap: clamp(22px, 3vw, 49px);
+  align-items: center;
+}
+.groupIntro {
+  display: grid;
+  gap: clamp(17px, 1.9vw, 30px);
+  padding-right: 12px;
+}
+.groupIntro h2 {
+  font-size: clamp(25px, 2.85vw, 47px);
+  letter-spacing: -0.01em;
+  font-family: 'Songti TC', 'Noto Serif TC', Georgia, serif;
+  line-height: 1.22;
+}
+.groupIntro p,
+.classCare {
+  line-height: 1.75;
+}
+.groupIntro h2 + p {
+  font-size: clamp(16px, 1.32vw, 22px);
+  margin-top: 14px;
+  color: #47445f;
+}
+.group .classCare {
+  text-align: center;
+  color: var(--sub);
+  font-size: 14px;
+  margin-top: 22px;
+}
+.storyArt,
+.chapters i,
+.moment,
+.portrait {
+  background-image: var(--comic);
+}
+.storyArt,
+.chapters i,
+.moment {
+  background-size: 202% 202%;
+  aspect-ratio: 1.5;
+}
+.storyArt {
+  position: relative;
+  border-radius: 23px;
+  box-shadow:
+    0 18px 43px #5b34591f,
+    0 3px 7px #5b345917;
+  background-color: #eed6c7;
+}
+.episode {
+  display: flex;
+  gap: 11px;
+  align-items: center;
+  font-size: 15px;
+  color: var(--accent);
+  font-weight: 710;
+}
+.episode b {
+  display: grid;
+  place-items: center;
+  font: 710 14px var(--mono);
+  color: white;
+  background: var(--accent);
+  border-radius: 50%;
+  width: 33px;
+  height: 33px;
+}
+.episode:after {
+  content: '';
+  flex: 1;
+  border-top: 1px solid #60447638;
+  margin-left: 8px;
+}
+.roleShort p {
+  font-weight: 620;
+  font-size: 14px;
+  color: var(--sub);
+  margin-bottom: 11px;
+}
+.group .groupIntro .actions button {
+  flex: 1;
+  border-radius: 29px;
+  font-size: 16px;
+  min-height: 51px;
+}
+.group .groupIntro .actions button.solid {
+  background: #433165;
+}
+.group .groupIntro .actions button:not(.solid) {
+  border-color: #ada2c2;
+  background: transparent;
+  color: #443661;
+}
+.group .groupIntro .actions button:hover {
+  box-shadow: 0 6px 16px #47356829;
+}
+.chapters {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+  margin: clamp(25px, 2.65vw, 46px) auto 0;
+}
+.group .chapters button {
+  display: flex;
+  gap: 13px;
+  padding: 9px;
+  text-align: left;
+  justify-content: start;
+  background: #ffffffa1;
+  border-radius: 16px;
+  border: 1px solid #45336620;
+  font-size: 14px;
+  min-width: 0;
+}
+.group .chapters button[aria-pressed='true'] {
+  box-shadow:
+    0 3px 10px #2514290b,
+    0 0 0 1px var(--accent);
+  border-color: var(--accent);
+  background: white;
+}
+.group .chapters i {
+  width: 34%;
+  flex: none;
+  border-radius: 10px;
+}
+.group .chapters button span {
+  display: grid;
+  gap: 6px;
+}
+.group .chapters button small {
+  color: var(--sub);
+  font-size: 12px;
+  font-weight: 560;
+}
+.group .chapters button b {
+  font-weight: 720;
+}
+.group .chapters button:enabled:hover {
+  border-color: var(--accent);
+  background: #fff;
+}
+.faceRow,
+.identity,
+.deviceHead {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.faceRow {
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+.identity small {
+  display: block;
+  font-size: 11px;
+  font-weight: 520;
+  letter-spacing: 0.05em;
+}
+.portrait {
+  display: inline-block;
+  width: 54px;
+  aspect-ratio: 1;
+  flex: none;
+  border-radius: 50%;
+  background-size: 400% 300%;
+  box-shadow: inset 0 0 0 1px #2b52631a;
+}
+.handover {
+  background: radial-gradient(circle at 60% 0, #49446e, transparent 65%), #222340;
+  display: flex;
+  min-height: 65vh;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 25px;
+  color: white;
+  text-align: center;
+  border-radius: 24px;
+  padding: 24px;
+}
+.handover .shield {
+  border-radius: 50%;
+  padding: 18px;
+  color: #89f2c7;
+  background: #bbfffa18;
+}
+.handover .over {
+  color: #dedcfb;
+  font-size: 14px;
+}
+.recipient .portrait {
+  width: 92px;
+}
+.recipient b {
+  font-size: 32px;
+}
+.recipient .identity {
+  gap: 19px;
+}
+.handover .actions {
+  justify-content: center;
+}
+.group .handover .solid {
+  background: #99f2d0;
+  color: #153c38;
+}
+.dots,
+.whoSaw {
+  display: flex;
+  gap: 12px;
+}
+.dots span {
+  width: 31px;
+  height: 31px;
+  display: grid;
+  place-items: center;
+  border: 1px solid #fff6;
+  border-radius: 50%;
+  color: white;
+}
+.dots .read {
+  background: #1c685a;
+}
+.singleRole,
+.puzzle,
+.responseGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+  align-items: start;
+  max-width: 1130px;
+  margin: auto;
+}
+.singleRole {
+  max-width: 940px;
+  align-items: center;
+}
+.singleRole .roleTask {
+  padding: 19px;
+}
+.mobileSim {
+  overflow: hidden;
+  border-radius: 27px;
+  border: 5px solid #292b3d;
+  background: white;
+  box-shadow: var(--shadow);
+}
+.deviceHead {
+  justify-content: space-between;
+  color: #fff;
+  background: var(--person);
+  padding: 13px 19px;
+}
+.deviceHead .portrait {
+  width: 41px;
+}
+.timeFace {
+  font: 600 14px var(--mono);
+}
+.bubbles {
+  padding: 18px 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+  background: linear-gradient(#f7f6fc, #efedf4);
+  min-height: 245px;
+}
+.bubble {
+  align-self: start;
+  max-width: 93%;
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  gap: 4px;
+}
+.bubble > small {
+  font-size: 12px;
+  color: #585373;
+}
+.bubble > div {
+  background: #fff;
+  border-radius: 0 16px 16px 16px;
+  padding: 11px 14px;
+  box-shadow: 0 2px 3px #23274507;
+}
+.bubble b {
+  font-size: 12px;
+  color: #593f80;
+}
+.bubble.self {
+  align-self: end;
+  align-items: end;
+}
+.bubble.self > div {
+  background: #d6f1e6;
+  border-radius: 16px 0 16px 16px;
+}
+.bubble.latest > div {
+  outline: 2px solid var(--person);
+}
+.unseen,
+.noMore {
+  padding: 13px;
+  color: var(--sub);
+  text-align: center;
+}
+.orderCard,
+.syncStrip,
+.adviceBox {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  border: 1px solid var(--line);
+  border-radius: 15px;
+  padding: 13px;
+}
+.orderCard b {
+  font: 640 13px var(--mono);
+  color: #574675;
+}
+.orderCard p {
+  flex: 1;
+}
+.orderCard > div {
+  display: grid;
+  gap: 4px;
+}
+.puzzle blockquote {
+  background: #383553;
+  color: white;
+  border-radius: 16px;
+  padding: 20px;
+  font-size: 19px;
+  font-weight: 660;
+}
+.puzzleNote,
+.adviceBox {
+  background: #fff2d7;
+  color: #673c1d;
+  border-radius: 15px;
+  padding: 17px;
+}
+.group .whoSaw button {
+  flex: 1;
+  flex-direction: column;
+  padding: 14px 6px;
+}
+.group .whoSaw button[aria-pressed='true'],
+.group .decision[aria-pressed='true'] {
+  border-color: var(--accent);
+  background: var(--soft);
+  color: var(--accent);
+}
+.syncStrip {
+  background: white;
+  margin-bottom: 17px;
+  padding: 9px 16px;
+}
+.threeScreens {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: start;
+  gap: 16px;
+}
+.threeScreens .bubbles {
+  height: clamp(315px, 48vh, 545px);
+  overflow: auto;
+}
+.group .decision {
+  display: grid;
+  justify-content: stretch;
+  text-align: left;
+  padding: 13px 18px;
+  gap: 6px;
+}
+.decision > span,
+.pathStatus > div {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+}
+.decision small {
+  color: var(--sub);
+  font-size: 14px;
+  font-weight: 500;
+}
+.pathStatus {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 6px;
+}
+.pathStatus > div {
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+  padding: 17px 8px;
+  background: #f0f0f2;
+  line-height: 1.45;
+  border-radius: 13px;
+  font-size: 14px;
+}
+.pathStatus > div.has {
+  background: #d0f4e5;
+  color: #15563a;
+}
+@media (max-width: 1030px) {
+  .groupHero {
+    grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+    gap: 24px;
+  }
+  .portrait {
+    width: 42px;
+  }
+  .threeScreens {
+    gap: 9px;
+  }
+  .bubbles {
+    padding: 14px 10px;
+  }
+  .mobileSim {
+    border-width: 3px;
+  }
+  .bubble > div {
+    padding: 10px;
+  }
+  .groupIntro {
+    gap: 14px;
+  }
+}
+@media (max-width: 830px) {
+  .singleRole,
+  .puzzle,
+  .responseGrid {
+    grid-template-columns: 1fr;
+    max-width: 640px;
+  }
+
+  .singleRole .roleTask {
+    padding: 0 6px;
+  }
+  .classCare {
+    font-size: 14px;
+  }
+  .deviceHead {
+    padding: 12px;
+  }
+  .deviceHead .portrait {
+    width: 33px;
+  }
+  .deviceHead .identity {
+    gap: 6px;
+  }
+  .timeFace {
+    font-size: 12px;
+  }
+}
+@media (max-width: 710px) {
+  .threeScreens {
+    display: flex;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    padding-bottom: 9px;
+    scrollbar-width: thin;
+  }
+  .threeScreens .mobileSim {
+    scroll-snap-align: start;
+    flex: 0 0 min(88%, 345px);
+  }
+  .group .threeScreens .bubbles {
+    height: 46vh;
+  }
+  .safe {
+    gap: 6px;
+    padding: 8px;
+    font-size: 12px;
+    margin-bottom: 13px;
+  }
+  .safe .row {
+    gap: 6px;
+  }
+  .safe .small {
+    font-size: 12px;
+    padding: 7px;
+  }
+  .faceRow .portrait {
+    width: 36px;
+  }
+  .faceRow .identity {
+    gap: 5px;
+    font-size: 13px;
+  }
+  .faceRow {
+    gap: 5px;
+  }
+  .groupIntro .actions button {
+    flex: 1;
+    font-size: 13px;
+    padding-inline: 5px;
+  }
+  .handover {
+    gap: 18px;
+  }
+  .group .titleRow h2 {
+    font-size: 20px;
+  }
+}
+
+@media screen {
+  body.group {
+    --paper: #faf7f0;
+    --ink: #302639;
+    --sub: #605568;
+    --line: #e1dbe2;
+    --accent: #5b4078;
+    --soft: #f2ebfa;
+    --dim: #ece7ec;
+    background:
+      radial-gradient(ellipse at 15% 14%, #ffdbb347 0, transparent 54%),
+      radial-gradient(ellipse at 90% 80%, #ddcae543 0, transparent 63%), var(--paper);
+  }
+  .group .studioHead nav,
+  .group .studioHead nav button,
+  .group .studioHead .export {
+    border-radius: 28px;
+  }
+  .group .studioHead .sign {
+    border-radius: 50%;
+  }
+  .group .safe {
+    border-radius: 0;
+    padding: 9px 0;
+    background: transparent;
+    border-top: 1px solid #735e6a25;
+    color: #466356;
+    font-size: 14px;
+    margin-bottom: 13px;
+  }
+  .group .safe button {
+    font-size: 13px;
+    background: #e7f1e8;
+    border-color: #d1e3d5;
+    color: #23563d;
+    border-radius: 20px;
+  }
+  .group .groupIntro .portrait {
+    box-shadow:
+      0 0 0 3px #fff,
+      0 4px 8px #45324a29;
+  }
+  .group .faceRow {
+    gap: 10px;
+  }
+  .group .groupIntro .faceRow .identity {
+    min-width: 0;
+  }
+  .group .handover {
+    background: radial-gradient(
+      ellipse at 50% 20%,
+      color-mix(in srgb, var(--person) 65%, #162037),
+      #201b32 89%
+    );
+  }
+  .group .recipient .portrait {
+    width: 108px;
+    box-shadow:
+      0 0 0 4px #ffffffe6,
+      0 0 0 12px #ffffff10;
+  }
+  .group .handover .shield {
+    background: none;
+    padding: 0;
+  }
+  .group .handover .recipient {
+    padding: 11px 0;
+  }
+  .group .recipient .identity {
+    gap: 26px;
+  }
+  .group .handover .actions button {
+    border-radius: 30px;
+    min-height: 48px;
+  }
+  .group .singleRole {
+    max-width: 1000px;
+    gap: 42px;
+  }
+  .roleTask .moment {
+    width: 100%;
+    border-radius: 18px;
+    box-shadow: 0 8px 22px #735f7a11;
+    margin-bottom: 8px;
+  }
+  .group .roleTask h2 {
+    font-family: 'Songti TC', 'Noto Serif TC', Georgia, serif;
+  }
+  .group .roleTask .solid {
+    border-radius: 38px;
+    min-height: 51px;
+  }
+  .group .mobileSim {
+    border-radius: 23px;
+    border: 0;
+    box-shadow:
+      0 0 0 1px #3424471c,
+      0 7px 21px #44315513;
+  }
+  .group .bubble {
+    max-width: 94%;
+    gap: 3px;
+  }
+  .group .bubble > small {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    color: #59536c;
+    font-size: 11.5px;
+  }
+  .group .deviceHead {
+    background: var(--person);
+    color: white;
+    padding: 13px 17px;
+  }
+  .group .deviceHead .portrait {
+    box-shadow: 0 0 0 2px #ffffff5c;
+  }
+  .group .bubbles {
+    gap: 12px;
+    background: linear-gradient(130deg, #ffffff50, #ffffff05), color-mix(in srgb, var(--person) 8%, #fbf9f4);
+    overscroll-behavior: contain;
+  }
+  .group .bubble > div {
+    box-shadow: 0 2px 6px #2e254509;
+    border-radius: 5px 16px 16px 16px;
+    line-height: 1.48;
+    padding: 9px 13px;
+  }
+  .group .bubble.self > div {
+    background: color-mix(in srgb, var(--person) 13%, white);
+    border-radius: 16px 5px 16px 16px;
+  }
+  .group .bubble.latest > div {
+    outline: 2px solid var(--person);
+    outline-offset: 1px;
+  }
+  .group .bubble > div b {
+    display: block;
+    font-size: 12px;
+    margin-bottom: 2px;
+  }
+  .group .bubble.self b {
+    color: #453145;
+  }
+  .group .noMore,
+  .group .unseen {
+    align-self: center;
+    color: #595368;
+    background: #ffffff97;
+    border-radius: 13px;
+    padding: 9px 13px;
+  }
+  .group .orderCard {
+    background: #faf8f4;
+    border-radius: 15px;
+    gap: 10px;
+    padding: 11px;
+  }
+  .group .puzzle blockquote {
+    background: #352349;
+    color: #fff9f0;
+    line-height: 1.55;
+    font-family: 'Songti TC', Georgia, serif;
+  }
+  .group .storyHeading {
+    margin: 4px 0 15px;
+  }
+  .group .storyHeading h2 {
+    font-family: 'Songti TC', 'Noto Serif TC', Georgia, serif;
+  }
+  .group .syncStrip {
+    border-radius: 19px;
+    background: #302642;
+    color: #fffbf2;
+    padding: 10px 19px;
+    gap: 14px;
+    box-shadow: 0 6px 19px #36274813;
+    margin-bottom: 13px;
+  }
+  .group .syncStrip .num {
+    color: #ffdf91;
+    font-size: 17px;
+    font-weight: 690;
+  }
+  .group .syncStrip button {
+    border-radius: 50%;
+    border-color: transparent;
+    background: #ffffff14;
+    color: white;
+  }
+  .group .syncStrip .runClock {
+    background: #ffdc93;
+    color: #312743;
+  }
+  .group .syncStrip .runClock svg {
+    fill: currentColor;
+  }
+  .group .syncStrip button:hover:enabled {
+    background: #f6f4ea;
+    color: #392f49;
+  }
+  .group .syncStrip input {
+    accent-color: #e9c6ff;
+    min-height: 26px;
+    margin: 0;
+  }
+  .group .syncStrip .grow {
+    display: grid;
+    gap: 2px;
+  }
+  .group #touchpoint {
+    font-size: 14px;
+    font-weight: 550;
+  }
+  .group .screenNav {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+    margin: 0 0 13px;
+  }
+  .group .focusChip {
+    border: 1px solid var(--line);
+    background: transparent;
+    padding: 8px 16px;
+    gap: 10px;
+    color: var(--sub);
+    min-height: 40px;
+    border-radius: 15px;
+  }
+  .group .focusChip:hover {
+    background: white;
+  }
+  .group .focusChip .portrait {
+    display: none;
+  }
+  .group .focusChip.reached {
+    color: var(--person);
+    background: #fffffff0;
+    border-color: color-mix(in srgb, var(--person) 45%, #fff);
+  }
+  .group .focusChip span {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+  }
+  .group .focusChip small {
+    font-size: 13px;
+    font-weight: 570;
+  }
+  .group .focusChip strong {
+    font-size: 14px;
+    font-weight: 710;
+  }
+  .group .threeScreens .bubbles {
+    height: clamp(312px, 44vh, 535px);
+  }
+  .group .threeScreens .mobileSim.noticeMe {
+    animation: recipientPulse 0.8s ease-out 1;
+  }
+  @keyframes recipientPulse {
+    from {
+      box-shadow:
+        0 0 0 3px var(--person),
+        0 0 0 8px #fff9;
+    }
+    to {
+      box-shadow: 0 0 0 0 transparent;
+    }
+  }
+  .group .pathStatus > div.has {
+    background: #176a5d;
+    color: white;
+  }
+  .group .responseGrid .decision[aria-pressed='true'] {
+    background: #f1ebf8;
+    color: #36264e;
+    box-shadow: 0 0 0 1px #714d95;
+  }
+  .group .responseGrid .decision small {
+    font-size: 14px;
+    padding-left: 26px;
+  }
+  @media (min-width: 1030px) {
+    .groupIntro .portrait {
+      width: clamp(44px, 3.8vw, 58px);
+    }
+  }
+  @media (max-width: 1120px) {
+    .groupIntro {
+      gap: 16px;
+      padding-right: 0;
+    }
+    .groupIntro .actions button {
+      padding: 8px;
+    }
+    .groupIntro .faceRow .identity {
+      gap: 7px;
+    }
+    .group .chapters button {
+      gap: 8px;
+      font-size: 13px;
+    }
+    .group .chapters button small {
+      font-size: 11px;
+    }
+    .group .chapters button span {
+      gap: 4px;
+    }
+    .group .faceRow .portrait {
+      width: 41px;
+    }
+  }
+  @media (max-width: 940px) {
+    .group .groupIntro .actions button {
+      padding: 9px 7px;
+      gap: 6px;
+      font-size: 14px;
+      min-height: 44px;
+    }
+    .group .groupIntro .faceRow .identity {
+      gap: 6px;
+    }
+    .group .groupIntro .faceRow .portrait {
+      width: 35px;
+    }
+    .group .groupIntro .identity b {
+      font-size: 14px;
+    }
+    .group .groupIntro .identity small {
+      font-size: 10px;
+      letter-spacing: 0;
+    }
+    .groupIntro h2 + p {
+      margin-top: 9px;
+    }
+    .group .chapters {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+    .group .chapters i {
+      max-width: 93px;
+    }
+    .group .chapters button span {
+      font-size: 14px;
+    }
+    .group .bubbles {
+      padding: 12px 11px;
+    }
+    .group .bubble > div {
+      font-size: 14px;
+      padding: 8px 10px;
+    }
+    .group .screenNav {
+      gap: 9px;
+    }
+    .group .safe {
+      margin-bottom: 7px;
+    }
+  }
+  @media (max-width: 830px) {
+    .group .singleRole {
+      max-width: 580px;
+      gap: 17px;
+    }
+    .group .singleRole .moment {
+      display: none;
+    }
+    .group .singleRole .roleTask {
+      gap: 8px;
+    }
+    .group .singleRole .roleTask p {
+      font-size: 14px;
+    }
+  }
+  @media (max-width: 740px) {
+    .group .studioHead {
+      padding: 8px 0 10px;
+      min-height: 0;
+    }
+    .group .groupHero {
+      max-width: 540px;
+      margin: auto;
+      gap: 15px;
+      grid-template-columns: 100%;
+    }
+    .group .storyArt {
+      border-radius: 17px;
+    }
+    .group .episode {
+      font-size: 13px;
+      gap: 7px;
+    }
+    .group .episode b {
+      width: 26px;
+      height: 26px;
+      font-size: 12px;
+    }
+    .group .groupIntro {
+      gap: 13px;
+    }
+    .group .groupIntro h2 {
+      font-size: 26px;
+    }
+    .group .groupIntro h2 + p {
+      margin-top: 7px;
+      font-size: 15px;
+      line-height: 1.52;
+    }
+    .group .groupIntro .faceRow {
+      justify-content: space-between;
+      gap: 9px;
+    }
+    .group .groupIntro .roleShort p {
+      font-size: 12px;
+      margin-bottom: 8px;
+    }
+    .group .groupIntro .faceRow .portrait {
+      width: 37px;
+    }
+    .group .groupIntro .actions button {
+      font-size: 14px;
+      min-height: 46px;
+    }
+    .group .chapters {
+      margin-top: 19px;
+      gap: 9px;
+      max-width: 540px;
+    }
+    .group .chapters button {
+      display: grid;
+      grid-template-columns: 1fr;
+      padding: 5px;
+      gap: 6px;
+      border-radius: 13px;
+    }
+    .group .chapters button i {
+      width: 100%;
+      max-width: none;
+      display: block;
+      border-radius: 9px;
+    }
+    .group .chapters button span {
+      padding: 3px 4px 6px;
+      font-size: 13px;
+    }
+    .group .safe {
+      font-size: 12px;
+      gap: 5px;
+      padding: 8px 0;
+      margin-bottom: 5px;
+    }
+    .group .safe button.small {
+      padding-inline: 7px;
+      font-size: 12px;
+    }
+    .group .safe .row {
+      gap: 6px;
+    }
+    .group .classCare {
+      font-size: 13px;
+      text-align: left;
+      margin-top: 15px;
+    }
+    .group .storyHeading {
+      gap: 6px;
+    }
+    .group .storyHeading .note {
+      font-size: 12px;
+    }
+    .group .storyHeading button {
+      font-size: 13px;
+      min-height: 39px;
+    }
+    .group .syncStrip {
+      gap: 6px;
+      padding: 9px 10px;
+      border-radius: 16px;
+    }
+    .group .syncStrip button {
+      min-width: 34px;
+      height: 36px;
+      min-height: 36px;
+    }
+    .group .syncStrip .num {
+      font-size: 13px;
+    }
+    .group #touchpoint {
+      font-size: 12px;
+    }
+    .group .syncStrip .row {
+      gap: 4px 10px;
+    }
+    .group .screenNav {
+      gap: 6px;
+    }
+    .group .focusChip {
+      padding: 6px;
+      min-height: 48px;
+      border-radius: 12px;
+      gap: 7px;
+    }
+    .group .focusChip :is(svg) {
+      display: none;
+    }
+    .group .focusChip .portrait {
+      display: block;
+      width: 30px;
+    }
+    .group .focusChip span {
+      display: grid;
+      gap: 2px;
+      text-align: left;
+    }
+    .group .focusChip strong {
+      font-size: 13px;
+    }
+    .group .focusChip small {
+      font-size: 11px;
+    }
+    .group .chapters button small {
+      letter-spacing: 0;
+    }
+    .group .threeScreens .bubbles {
+      height: clamp(265px, 41vh, 415px);
+    }
+    .group .deviceHead {
+      padding: 10px 13px;
+    }
+  }
+  @media (max-width: 380px) {
+    .group .focusChip .portrait {
+      display: none;
+    }
+    .group .safe .row > svg {
+      display: none;
+    }
+    .group .groupIntro .faceRow .portrait {
+      width: 31px;
+    }
+    .group .groupIntro .faceRow {
+      gap: 5px;
+    }
+    .group .groupIntro .faceRow .identity b {
+      font-size: 13px;
+    }
+    .group .groupIntro .actions button {
+      font-size: 13px;
+    }
+    .group .groupIntro .faceRow .identity small {
+      font-size: 10px;
+    }
+    .group .groupIntro h2 {
+      font-size: 24px;
+    }
+    .group .chapters button span {
+      font-size: 12px;
+    }
+    .group .handover .recipient .portrait {
+      width: 86px;
+    }
+  }
+}
