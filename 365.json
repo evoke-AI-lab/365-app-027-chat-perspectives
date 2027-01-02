@@ -30,5 +30,43 @@
   "screenshots": [
     "https://raw.githubusercontent.com/evoke-AI-lab/365-app-027-chat-perspectives/main/catalogue/preview.webp"
   ],
-  "icon": "https://raw.githubusercontent.com/evoke-AI-lab/365-app-027-chat-perspectives/main/catalogue/icon.png"
+  "icon": "https://raw.githubusercontent.com/evoke-AI-lab/365-app-027-chat-perspectives/main/catalogue/icon.png",
+  "guide": {
+    "search": {
+      "zh-HK": [
+        "數碼公民",
+        "網絡溝通",
+        "同理心",
+        "群組對話",
+        "旁觀者",
+        "求助",
+        "私隱"
+      ],
+      "en": [
+        "digital citizenship",
+        "group chat",
+        "empathy",
+        "perspective taking",
+        "bystanders",
+        "help seeking",
+        "privacy"
+      ]
+    },
+    "classroom": {
+      "zh-HK": "只用程式內的虛構情境。三人共用一部裝置，輪流閱讀各自角色看見的訊息。每人寫下一項已知事實和一項推測，暫時不要向組員透露其他內容。\n\n合併時間線後，請各人修訂一個推測。比較公開回應、私下支援和向成人求助，說明每個選擇會讓誰知道哪一件事。可以選擇跳過個別情境。",
+      "en": "Use a fictional scenario from the app. Pass one device among three readers. Each records one fact their role knows and one inference, keeping the rest of the messages private for now.\n\nCombine the timeline and revise one assumption per role. Compare a public reply, private support and asking an adult for help. Identify who would learn what in each case. Offer the option to skip a scenario."
+    },
+    "faq": [
+      {
+        "question": {
+          "zh-HK": "學生想用真實群組截圖討論，可以怎樣替代？",
+          "en": "What can we use instead of a screenshot from a real chat?"
+        },
+        "answer": {
+          "zh-HK": "讓學生選最接近的虛構情境，說明角色欠缺哪些資料。課堂只討論角色的選擇，不展示真實對話或辨認當事人。",
+          "en": "Choose the closest fictional scenario and identify what each character could not see. Discuss the characters’ choices and keep actual conversations and identities out of the activity."
+        }
+      }
+    ]
+  }
 }
